@@ -7,9 +7,9 @@ The dashboard provides insights into sales performance across different coffee t
 
 ## 📋Project Workflow
 
-1. Data Collection
+#### 1. Data Collection
    
-•	Gathered data from three tables: 
+  •	Gathered data from three tables: 
 
           o	Customers Table 
 
@@ -17,23 +17,23 @@ The dashboard provides insights into sales performance across different coffee t
 
           o	Products Table 
 
-3. Data Integration
+#### 2. Data Integration
    
-•	Used XLOOKUP and INDEX MATCH functions to combine related data across tables 
+  •	Used XLOOKUP and INDEX MATCH functions to combine related data across tables 
 
-•	Retrieved customer details, product information, and sales attributes 
+  •	Retrieved customer details, product information, and sales attributes 
 
-5. Data Transformation
+#### 3. Data Transformation
    
-•	Cleaned and formatted the dataset 
+  •	Cleaned and formatted the dataset 
 
-•	Structured data for reporting and analysis
+  •	Structured data for reporting and analysis
 
-•	Created calculated sales-related fields 
+  •	Created calculated sales-related fields 
 
-7. Data Analysis
+#### 4. Data Analysis
    
-•	Built Pivot Tables to analyze: 
+  •	Built Pivot Tables to analyze: 
 
           o	Sales trends over time
 
@@ -43,9 +43,9 @@ The dashboard provides insights into sales performance across different coffee t
 
           o	Coffee type performance 
 
-9. Dashboard Development
+#### 5. Dashboard Development
     
-•	Designed an interactive dashboard using: 
+  •	Designed an interactive dashboard using: 
 
          o	Pivot Charts
 
@@ -53,7 +53,7 @@ The dashboard provides insights into sales performance across different coffee t
 
          o	Slicers 
 
-•	Enabled dynamic filtering for better business analysis 
+  •	Enabled dynamic filtering for better business analysis 
 
 ## 🛠️Tech Stack Used
 
@@ -107,7 +107,7 @@ The dashboard provides insights into sales performance across different coffee t
 
 ## 📊Dashboard
 
-Dashboard Components
+#### Dashboard Components
 
 •	Sales Over Time (Line Chart)
 
@@ -115,7 +115,7 @@ Dashboard Components
 
 •	Top 5 Customers (Bar Chart) 
 
-Interactive Filters
+#### Interactive Filters
 
 •	Timeline Filter 
 
