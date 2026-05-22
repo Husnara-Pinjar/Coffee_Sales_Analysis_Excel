@@ -124,3 +124,6 @@ The dashboard provides insights into sales performance across different coffee t
 •	Size Slicer 
 
 •	Loyalty Card Slicer 
+
+<img width="1462" height="697" alt="Coffee_Sales_Dashboard" src="https://github.com/user-attachments/assets/715c1985-d4c8-4fef-8236-a0353df4b754" />
+
